@@ -1,0 +1,19 @@
+variable,source_field,description,data_type,coding_or_treatment
+denied,action_taken,Indicates whether the application was denied.,Binary,1 = Denied (action_taken 3); 0 = Originated or approved but not accepted (action_taken 1 or 2).
+loan_program,loan_type,Mortgage loan program.,Categorical,1 = Conventional; 2 = FHA; 3 = VA; 4 = USDA/FSA/RHS.
+dti_category,debt_to_income_ratio,Reported debt-to-income ratio category.,Ordered categorical,Retains HMDA categories; Missing and Exempt are distinguished. No category midpoints are imputed.
+income,income,Applicant income.,Numeric,"Reported in thousands of dollars. Missing, zero, and negative values are flagged."
+income_numeric,income,Numeric version of applicant income.,Numeric,Converted to numeric; nonnumeric or missing values become missing.
+loan_amount,loan_amount,Requested mortgage loan amount.,Numeric,Reported in dollars.
+ltv_numeric,loan_to_value_ratio,Numeric loan-to-value ratio.,Numeric,Converted to numeric; missing and exempt values remain missing. Values above 200 are flagged as implausible.
+derived_race,derived_race,HMDA-derived applicant race category.,Categorical,"Original categories retained, including Joint and Race Not Available."
+derived_ethnicity,derived_ethnicity,HMDA-derived applicant ethnicity category.,Categorical,"Original categories retained, including Joint and Ethnicity Not Available."
+applicant_age,applicant_age,Applicant age category.,Categorical,Original age groups retained; 8888 (Not Applicable) remains a distinct category.
+derived_sex,derived_sex,HMDA-derived applicant sex category.,Categorical,"Male, Female, Joint, and Sex Not Available retained."
+county_code,county_code,County code for the property location.,Categorical,"Treated as a geographic category, not a continuous numeric measure."
+lei,lei,Legal Entity Identifier identifying the lending institution.,Categorical,Used to identify and account for lender-level differences.
+income_valid,income,Income data-quality indicator.,Binary,True when income is numeric and greater than zero.
+ltv_valid,loan_to_value_ratio,LTV data-quality indicator.,Binary,True when LTV is numeric and no greater than 200.
+dti_valid,debt_to_income_ratio,DTI data-quality indicator.,Binary,True when DTI is reported and not Exempt.
+main_program,loan_type,Identifies applications in the three main loan programs.,Binary,"True for Conventional, FHA, and VA; False for USDA/FSA/RHS."
+complete_case_eligible,Multiple fields,Indicates whether an application meets the complete-case sample requirements.,Binary,"Requires a main loan program and valid DTI, positive income, valid LTV, loan amount, applicant age, sex, and county."
