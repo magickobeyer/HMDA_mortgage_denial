@@ -1,0 +1,10 @@
+dti_cat,loan_program,miss_ind_std_pred_pct,complete_case_std_pred_pct,diff_pp
+30%-<36%,Conventional,3.92,3.49,0.43
+50%-60%,Conventional,72.86,72.61,0.25
+>60%,Conventional,93.82,94.1,-0.28
+30%-<36%,FHA,4.67,4.62,0.05
+50%-60%,FHA,7.73,7.21,0.52
+>60%,FHA,98.11,98.35,-0.24
+30%-<36%,VA,3.7,3.86,-0.16
+50%-60%,VA,4.48,4.68,-0.2
+>60%,VA,30.94,33.8,-2.86

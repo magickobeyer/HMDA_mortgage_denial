@@ -1,0 +1,10 @@
+hmda_reason_code,reason_label,mentions,pct_of_denied_loans
+1,Debt-to-income ratio,2793,47.8
+3,Credit history,946,16.19
+4,Collateral,807,13.81
+5,Insufficient cash,687,11.76
+6,Unverifiable information,664,11.36
+9,Other,639,10.94
+7,Credit application incomplete,441,7.55
+2,Employment history,268,4.59
+8,Mortgage insurance denied,6,0.1
