@@ -1,0 +1,13 @@
+dti_4,program,n_denied,n_cited,pct_cited,sparse
+<45,Conventional,1177,67,5.7,False
+<45,FHA,507,34,6.7,False
+<45,VA,177,9,5.1,True
+45-49,Conventional,525,115,21.9,False
+45-49,FHA,338,82,24.3,False
+45-49,VA,68,12,17.6,True
+50%-60%,Conventional,536,474,88.4,False
+50%-60%,FHA,644,349,54.2,False
+50%-60%,VA,131,49,37.4,False
+>60%,Conventional,790,742,93.9,False
+>60%,FHA,715,667,93.3,False
+>60%,VA,233,192,82.4,False

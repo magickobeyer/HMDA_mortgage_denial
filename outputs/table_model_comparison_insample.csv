@@ -1,0 +1,9 @@
+,parameters,logLik,AIC,BIC,dAIC,dBIC
+M0 DTI (19 levels),19.0,-16620.6,33279.2,33455.5,3328.0,3021.8
+M1 + program,21.0,-16365.6,32773.2,32968.1,2821.9,2534.3
+M2b band + program + controls,35.0,-16132.9,32335.8,32660.6,2384.6,2226.8
+M2 19-level + program + controls,46.0,-16121.3,32334.6,32761.4,2383.3,2327.6
+M3 band x program + controls,49.0,-15040.0,30178.0,30632.6,226.7,198.9
+M4 19-level x program + controls,82.0,-15020.5,30205.1,30965.9,253.8,532.1
+"M7 band x program, log loan (final)",49.0,-14976.1,30050.2,30504.8,98.9,71.0
+M8 final + quadratics,52.0,-14923.6,29951.3,30433.7,0.0,0.0

@@ -1,0 +1,7 @@
+check,applications,denials,denial_rate_pct
+LTV > 100,1958,268,13.69
+LTV > 105,431,73,16.94
+LTV > 150,0,0,
+"Income > $1,000K",633,42,6.64
+"Income > $5,000K",114,2,1.75
+Loan > $5M,25,7,28.0

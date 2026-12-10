@@ -1,0 +1,6 @@
+reason,applications,denials,denial_rate_pct
+DTI missing or exempt,1235.0,430.0,34.82
+Income missing or <= 0,1089.0,287.0,26.35
+LTV missing,2026.0,497.0,24.53
+County missing,314.0,196.0,62.42
+Any of the four,3820.0,866.0,22.67

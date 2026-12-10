@@ -1,0 +1,3 @@
+,applications,denials,denial_rate_pct,share_of_apps_pct,share_of_denials_pct
+DTI < 50,66109,2792,4.22,83.63,47.8
+DTI >= 50,12942,3049,23.56,16.37,52.2

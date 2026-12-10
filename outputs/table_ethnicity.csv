@@ -1,0 +1,5 @@
+ethnicity,applications,denials,share_pct,denial_rate_pct,ci_low_pct,ci_high_pct,gap_vs_reference_pp
+Not Hispanic or Latino,44594,2773,56.41,6.22,6.0,6.45,0.0
+Hispanic or Latino,18440,1881,23.33,10.2,9.77,10.65,3.98
+Ethnicity Not Available,11613,916,14.69,7.89,7.41,8.39,1.67
+Joint,4404,271,5.57,6.15,5.48,6.9,-0.06

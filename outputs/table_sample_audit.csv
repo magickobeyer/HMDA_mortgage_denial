@@ -1,0 +1,5 @@
+sample,applications,denials,denial_rate_pct,removed_from_previous
+Primary subset (all programs),83534,6791,8.13,
+"Conventional, FHA, VA",82877,6712,8.1,657.0
+Complete cases,79057,5846,7.39,3820.0
+Analysis sample,79051,5841,7.39,6.0

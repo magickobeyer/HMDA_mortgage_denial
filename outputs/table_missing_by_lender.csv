@@ -1,0 +1,5 @@
+flag,rows_missing,lenders_with_any,share_at_top5_lenders_pct,min_pct_of_own_apps_missing_at_top5
+DTI missing/exempt,1235,73,80.0,10.8
+Income missing or <= 0,1089,125,47.3,3.2
+LTV missing,2026,51,85.2,10.8
+County missing,314,9,98.7,0.3
