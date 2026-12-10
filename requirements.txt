@@ -1,0 +1,11 @@
+numpy
+pandas
+scipy
+scikit-learn>=1.4
+statsmodels
+matplotlib
+seaborn
+joblib
+nbclient
+nbformat
+ipykernel

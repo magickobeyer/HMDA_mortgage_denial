@@ -1,1 +1,7 @@
 .venv/
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+.DS_Store
+# raw HMDA download (keep local, do not add new copies)
+data/raw/
