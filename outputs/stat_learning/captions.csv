@@ -1,0 +1,67 @@
+item,file,caption
+Table 1,outputs/stat_learning/table_01_filter_waterfall.csv,Sample filter waterfall (rows and denials remaining after each step).
+Table 2,outputs/stat_learning/table_02_sample_by_loan_type.csv,Primary sample by loan type (denial rate in percent). USDA is excluded from the main models.
+Table 3,outputs/stat_learning/table_03_usda_summary.csv,USDA applications by DTI category (summary only).
+Table 4,outputs/stat_learning/table_04_split_check.csv,"Train/test split: rows, denials and denial rate (%) by loan type."
+Table 5,outputs/stat_learning/table_05_missingness_audit.csv,"Missing, non-numeric and unusable values in the main-model sample (income <= 0 is set aside before any log; DTI Missing/Exempt are kept as their own categories)."
+Figure 1,figures/stat_learning/fig_missingness.png,Missing or unusable values by loan type (left) and the denial rate when a value is missing versus observed (right).
+Table 6,outputs/stat_learning/table_06_missing_choices.csv,Rows affected by each missing-value choice (main-model sample).
+Figure 2,figures/stat_learning/fig_dti_by_loan_type.png,"Denial rate by debt-to-income category and loan type, with 95% Wilson intervals. Counts above the bars; hatched bars have n < 50."
+Table 7,outputs/stat_learning/table_07_dti_by_loan_type.csv,"Denial rate by DTI category x loan type (percent), Wilson 95% CI; sparse = n < 50."
+Figure 3,figures/stat_learning/fig_deciles.png,"Denial rate by decile of combined LTV (left) and income (right), by loan type, with 95% Wilson intervals. Deciles are over rows with a usable value; n is printed along the bottom."
+Figure 4,figures/stat_learning/fig_rate_race.png,"Unadjusted denial rate by derived race. Hatched grey bars are sparse (n < 50). These are raw rates, not adjusted gaps."
+Figure 5,figures/stat_learning/fig_rate_ethnicity.png,Unadjusted denial rate by derived ethnicity.
+Table 8,outputs/stat_learning/table_08_race_ethnicity_rates.csv,Unadjusted denial rates by race and ethnicity (percent).
+Figure 6,figures/stat_learning/fig_rate_county.png,"Unadjusted denial rate by Arizona county, ordered by number of applications."
+Table 9,outputs/stat_learning/table_09_screening_univariate.csv,"Univariate screening on the training set (effect size = Cramer's V for categorical, |2*AUC-1| for numeric). Rank by effect size; q = Benjamini-Hochberg adjusted p-value."
+Figure 7,figures/stat_learning/fig_cramers_v.png,Cramer's V between categorical predictors (and the outcome). County is nearly determined by its own levels and is moderately associated with race and ethnicity.
+Figure 8,figures/stat_learning/fig_spearman.png,"Spearman correlations among numeric predictors (pairwise complete). Loan amount, property value and income move together."
+Table 10,outputs/stat_learning/table_10_vif.csv,Variance inflation factors on the training design (dummy columns summarized per variable; reference categories dropped).
+Figure 9,figures/stat_learning/fig_lasso_path.png,"Lasso logistic coefficient paths colored by variable (left) and 5-fold CV log loss (right); dashed = minimum, dotted = 1-SE choice."
+Table 11,,Feature screening summary and retained set (also exported as feature_screening.csv).
+Table 12,outputs/stat_learning/table_12_model_specs.csv,"Models, selected hyperparameters (5-fold CV on log loss) and fitting time."
+Table 13,outputs/stat_learning/table_13_complete_case_vs_impute.csv,"Baseline logistic: complete-case versus median-impute fit, both scored on complete-case test rows."
+Table 14,outputs/stat_learning/table_14_loss_test.csv,"Loss values on the test set, models ordered by test log loss. cal_slope/cal_intercept: logistic recalibration of the outcome on the predicted log-odds (ideal 1 and 0)."
+Table 15,outputs/stat_learning/table_15_loss_cv.csv,"Loss values on the CV (out-of-fold), models ordered by test log loss. cal_slope/cal_intercept: logistic recalibration of the outcome on the predicted log-odds (ideal 1 and 0)."
+Table 16,outputs/stat_learning/table_16_loss_train.csv,"Loss values on the training set (in-sample), models ordered by test log loss. cal_slope/cal_intercept: logistic recalibration of the outcome on the predicted log-odds (ideal 1 and 0)."
+Table 17,outputs/stat_learning/table_17_thresholds.csv,"Cost-minimizing thresholds (chosen on CV predictions, cost ratio 4:1)."
+Figure 10,figures/stat_learning/fig_loss_vs_complexity.png,"Random forest log loss versus complexity: minimum leaf size (left, 5-fold CV) and number of trees (right, inner validation split). Dashed = training, solid = held out. The logistic baseline has a fixed number of parameters and no tuning curve."
+Table 18,outputs/stat_learning/table_18_test_metrics_ci.csv,Test metrics with lender-cluster bootstrap 95% intervals.
+Table 19,outputs/stat_learning/table_19_paired_vs_baseline.csv,Paired cluster-bootstrap differences versus the baseline (Logistic (DTI x type)); negative log-loss/Brier/0-1 differences and positive AUC/PR-AUC differences favor the model.
+Figure 11,figures/stat_learning/fig_paired_differences.png,"Random forest minus Logistic (DTI x type) on the test set for four metrics, with paired lender-cluster bootstrap 95% intervals. An interval that excludes zero is a difference larger than resampling noise."
+Table 20,outputs/stat_learning/table_20_lender_grouped_cv.csv,Out-of-fold performance on the main-model sample: random folds versus lender-grouped folds.
+Table 21,outputs/stat_learning/table_21_lender_sensitivity.csv,Sensitivity: adding a lender-level denial rate to the baseline (test set; 99.8% of test rows are from lenders seen in training).
+Table 22,outputs/stat_learning/table_22_residual_summary.csv,Residual summaries on the test set (Pearson SD near 1 and a large HL p-value indicate adequate fit).
+Figure 12,figures/stat_learning/fig_roc_pr.png,ROC (left) and precision-recall (right) curves on the test set for the logistic baseline and the random forest.
+Figure 13,figures/stat_learning/fig_loss_by_dti.png,"Mean test log loss per application (left) and each DTI category's share of total test log loss (right), for both models."
+Table 23,outputs/stat_learning/table_23_loss_by_dti.csv,Mean log loss and share of total log loss by DTI category (test set).
+Figure 14,figures/stat_learning/fig_residual_types.png,"Raw, Pearson and deviance residuals against predicted log-odds on the test set for the baseline logistic model (top) and the best ML model (bottom). Orange = denied, blue = approved."
+Figure 15,figures/stat_learning/fig_binned_residuals_baseline.png,Binned raw residuals (20 equal-count bins) with ±2 SE bands for Logistic (DTI x type): by predicted probability and by each continuous predictor (test set). Bins outside the band signal misfit.
+Figure 16,figures/stat_learning/fig_binned_residuals_ml.png,Binned raw residuals (20 equal-count bins) with ±2 SE bands for Random forest: by predicted probability and by each continuous predictor (test set). Bins outside the band signal misfit.
+Table 24,outputs/stat_learning/table_24_decile_calibration.csv,Observed versus mean predicted denial by baseline-probability decile (test).
+Figure 17,figures/stat_learning/fig_resid_dti_type_baseline.png,"Mean raw residual (percentage points) by DTI x loan type for Logistic (DTI x type) on the test set, with 95% intervals from the binomial variance."
+Figure 18,figures/stat_learning/fig_resid_dti_type_ml.png,"Mean raw residual (percentage points) by DTI x loan type for Random forest on the test set, with 95% intervals from the binomial variance."
+Figure 19,figures/stat_learning/fig_calibration.png,"Calibration of predicted denial probabilities on the test set (deciles, 95% Wilson bands) for the baseline logistic model and the best ML model."
+Figure 20,figures/stat_learning/fig_influence.png,Leverage against fitted probability (left) and the largest Cook's distances (right) for the baseline logistic GLM on the training rows.
+Table 25,outputs/stat_learning/table_25_top_cooks.csv,Ten most influential training rows by Cook's distance (baseline GLM).
+Table 26,outputs/stat_learning/table_26_influence_refit.csv,Test metrics of the baseline refit without the most influential 0.5% of training rows.
+Table 27,outputs/stat_learning/table_27_subgroup_residuals_baseline.csv,Subgroup residual summary on the test set: Logistic (DTI x type).
+Table 28,outputs/stat_learning/table_28_subgroup_residuals_ml.csv,Subgroup residual summary on the test set: Random forest.
+Table 29,outputs/stat_learning/table_29_glm_bootstrap.csv,"Baseline GLM coefficients for DTI, loan type and their interaction: model SE, lender-clustered SE and cluster-bootstrap SE and 95% interval (log-odds scale; DTI Exempt rows are excluded from this fit)."
+Table 30,outputs/stat_learning/table_30_interaction_tests.csv,Tests of H0: no DTI x loan-type interaction (logit scale). The smallest attainable permutation p-value is 1/1001.
+Figure 21,figures/stat_learning/fig_permutation_interaction.png,Permutation null distribution of the interaction score statistic.
+Table 31,outputs/stat_learning/table_31_interaction_cells_bh.csv,"Individual DTI x loan-type interaction coefficients (lender-clustered Wald), with Benjamini-Hochberg adjusted p-values across the cells."
+Table 32,outputs/stat_learning/table_32_hoeffding.csv,"Test 0-1 loss with a Hoeffding 95% interval (half-width 0.0105, n = 16,576) next to the lender-cluster bootstrap interval."
+Table 33,outputs/stat_learning/table_33_cv_risk.csv,"5-fold cross-validation risk estimates with standard errors across folds (hyperparameters were tuned on the same folds, so these are mildly optimistic)."
+Table 34,outputs/stat_learning/table_34_std_type.csv,Average predicted denial (%) if everyone had each loan type (95% cluster-bootstrap CI). DTI Exempt has only 7 applications and no denials; treat it as an extrapolation.
+Table 35,outputs/stat_learning/table_35_std_dti.csv,Average predicted denial (%) if everyone had each DTI category (95% cluster-bootstrap CI). DTI Exempt has only 7 applications and no denials; treat it as an extrapolation.
+Table 36,outputs/stat_learning/table_36_std_cells.csv,Average predicted denial (%) if everyone had a given DTI category and loan type.
+Figure 22,figures/stat_learning/fig_standardized_probabilities.png,Standardized predicted denial probabilities by loan type (left) and by DTI category and loan type (right) with 95% lender-cluster bootstrap intervals.
+Table 37,outputs/stat_learning/table_37_std_contrasts.csv,"Loan-type gap in standardized denial probability within each DTI category (percentage points, 95% cluster-bootstrap CI)."
+Table 38,outputs/stat_learning/table_38_nested_gaps.csv,"Percentage-point denial gaps versus White (race) and Not Hispanic (Hispanic row) across nested models, with 95% cluster-bootstrap intervals."
+Figure 23,figures/stat_learning/fig_nested_gaps.png,Denial gaps (percentage points) for selected race and ethnicity groups as controls are added.
+Table 39,outputs/stat_learning/table_39_permutation_importance.csv,Permutation importance on the test set: increase in log loss (and drop in AUC) when one input is shuffled.
+Figure 24,figures/stat_learning/fig_permutation_importance.png,Permutation importance (increase in test log loss) for the baseline logistic model and the best ML model.
+Figure 25,figures/stat_learning/fig_partial_dependence.png,"Partial dependence of predicted denial on DTI category and loan type for the baseline logistic model (dashed) and Random forest (solid), averaging over the test rows."
+Table 40,outputs/stat_learning/table_40_partial_dependence.csv,"Partial dependence values (average predicted denial, %)."
+Table 41,outputs/stat_learning/table_41_winners.csv,Best test-set model on each metric.

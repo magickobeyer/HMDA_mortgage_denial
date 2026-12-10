@@ -1,0 +1,5 @@
+test,statistic,df,p_value
+Likelihood ratio (iid),2290.165715147028,18,0.0
+"Wald, lender-clustered covariance",471.4966767678104,18,1.0110978054759737e-88
+Permutation score test (1000 permutations),2701.6701341216467,18,0.000999000999000999
+"Permutation score test, asymptotic chi-square",2701.6701341216467,18,0.0

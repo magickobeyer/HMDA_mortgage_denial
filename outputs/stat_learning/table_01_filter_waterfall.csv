@@ -1,0 +1,12 @@
+step,rows,denials,rows_dropped,denial_rate_pct
+Raw Arizona HMDA 2025,245770,50167,0,20.41
+loan_purpose == 1 (home purchase),109637,11691,136133,10.66
+lien_status == 1 (first lien),105163,10816,4474,10.28
+occupancy_type == 1 (principal residence),92448,9557,12715,10.34
+construction_method == 1 (site-built),84621,7039,7827,8.32
+total_units == '1',84275,6970,346,8.27
+reverse_mortgage != 1,84153,6965,122,8.28
+open-end_line_of_credit != 1,83675,6807,478,8.14
+business_or_commercial_purpose != 1,83635,6799,40,8.13
+"action_taken in {1, 2, 3}",83635,6799,0,8.13
+drop exempt (1111) in the three flag columns,83534,6791,101,8.13

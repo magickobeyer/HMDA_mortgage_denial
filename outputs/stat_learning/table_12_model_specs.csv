@@ -1,0 +1,3 @@
+,family,tuned parameters,seconds
+Logistic (DTI x type),glm,none,12.802704811096191
+Random forest,forest,"{'max_features': 0.4, 'min_samples_leaf': 20}",22.528342962265015

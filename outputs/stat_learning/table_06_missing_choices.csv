@@ -1,0 +1,4 @@
+,rows dropped,rows kept,denials kept,rows with an imputed value,rows with native NaN,denial rate % of rows dropped
+(a) complete-case,3886,78991,5690,0,0,26.299536798764795
+(b) median impute + indicator,0,82877,6712,3886,0,
+(c) native NaN (trees),0,82877,6712,0,3886,
